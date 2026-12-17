@@ -178,7 +178,7 @@ Full technical documentation available in three languages:
 
 ## Authors
 
-**Reymar** — mathematical specification · hydrological domain expertise  
+[Reymar Rodríguez Alvarado](https://github.com/reyartsrey-web) — Co-Founder · Conceptual Design · Mathematical Specification · Hydrological Domain Expertise  
 **Kent Valera Chirinos** — technical implementation · systems engineering  
 
 ---
